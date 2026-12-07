@@ -13,12 +13,12 @@ repos:
         args: ["-L", "Synopsys,synopsys"]
 
   - repo: https://github.com/yoheimuta/protolint
-    rev: c5433e2d6826441fc6150e7eb0ff5ad568100ad5  # frozen: v0.58.0
+    rev: 16197ccc0462ba1fb4084435d788bdf05f52b5b5  # frozen: v0.59.1
     hooks:
       - id: protolint
 
   - repo: https://github.com/ansys/pre-commit-hooks
-    rev: 5e97ca56e2fd5940a745fcba5b1fa6569198267f  # frozen: v0.8.3
+    rev: 5040e1fffc2867225e12b55a15e11d207663f1a6  # frozen: v0.8.4
     hooks:
       - id: add-license-headers
         files: '(src/|setup).*(\.py|\.proto)$'
